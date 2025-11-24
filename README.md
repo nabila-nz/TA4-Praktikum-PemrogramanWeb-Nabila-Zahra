@@ -1,9 +1,3 @@
-Tentu, ini adalah draf file **README.md** yang dapat Anda gunakan untuk *repository* GitHub proyek Manajemen Kontak Sederhana berbasis PHP Anda.
-
-Saya telah menyusunnya dengan bagian-bagian standar yang dibutuhkan oleh proyek *open-source*, termasuk deskripsi, fitur, teknologi, instalasi, dan lisensi.
-
------
-
 # 𐙚˖˚ Pengelola Kontak Cantik ❀
 
 Aplikasi Web Sederhana untuk **Manajemen Kontak** (CRUD - *Create, Read, Update, Delete*) yang dibangun menggunakan **PHP Native** dan mengandalkan **Session** untuk penyimpanan data sementara. Proyek ini sangat cocok untuk studi kasus bagi pemula yang ingin memahami konsep dasar PHP, *Form Handling*, dan pola **Post/Redirect/Get (PRG)**.
